@@ -1,0 +1,1 @@
+Create a public page for a fictional quote. Prefill seller Northwind Labs and customer Harbor Analytics GmbH. Include two line items, a discount approval status, calculated totals, and a Download button for the quote PDF. No login and no CRM.

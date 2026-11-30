@@ -1,0 +1,50 @@
+repo: quote-to-cash-demo
+title: Build a fictional quote with discount approval
+github: https://github.com/diom-noca/quote-to-cash-demo
+pages: https://diom-noca.github.io/quote-to-cash-demo/
+one_liner: A prompt builds a public quote for Harbor Analytics GmbH, with a discount approval status and a PDF download. It does not connect to a CRM.
+product: Quote-to-cash automation
+product_url: https://noca.ai/solutions/quote-to-cash/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=quote-to-cash-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=quote-to-cash-demo
+sample_href:
+topics:
+  - quote-to-cash
+  - quotes
+  - approvals
+  - no-code
+  - document-generation
+related:
+  products:
+    - name: Quote-to-cash automation
+      url: https://noca.ai/solutions/quote-to-cash/
+    - name: Document Generation
+      url: https://noca.ai/document-generation/
+    - name: E-Signature
+      url: https://noca.ai/e-signature/
+    - name: Salesforce Integration
+      url: https://noca.ai/integrations/salesforce/
+  solution:
+    name: Quote-to-cash automation
+    url: https://noca.ai/solutions/quote-to-cash/
+  customer:
+    name: Cymulate
+    url: https://noca.ai/customers/cymulate/
+  comparison:
+    name: Noca vs PandaDoc
+    url: https://noca.ai/compare/noca-vs-pandadoc/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+  - q: Does this demo connect to a live CRM?
+    a: No. Harbor Analytics GmbH, Northwind Labs, and Maya Cohen are fictional. Do not add a live CRM connection to this sample.
+  - q: What should happen when the discount approval status changes?
+    a: The page should download an updated quote PDF. A dialog with only Done is not enough for this demo.
+  - q: Can I run this from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server, once a real connection exists. Do not paste a workspace URL into this repo.
+  - q: Why is there no local script?
+    a: A local script would not show the Noca solution. The published page is the demo.
+  - q: How is this different from the invoice automation demo?
+    a: The invoice demo is an approved invoice PDF. This demo is the quote, with a discount approval status, before an invoice exists.
