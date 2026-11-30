@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/quote-to-cash-demo/
 one_liner: A prompt builds a public quote for Harbor Analytics GmbH, with a discount approval status and a PDF download. It does not connect to a CRM.
 product: Quote-to-cash automation
 product_url: https://noca.ai/solutions/quote-to-cash/
-demo_url:
+demo_url: https://app.noca.ai/s/hi4lsM0
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=quote-to-cash-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=quote-to-cash-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-pandadoc/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live page linked in this repo. It shows the fictional quote and does not connect to a live CRM.
   - q: Does this demo connect to a live CRM?
     a: No. Harbor Analytics GmbH, Northwind Labs, and Maya Cohen are fictional. Do not add a live CRM connection to this sample.
   - q: What should happen when the discount approval status changes?

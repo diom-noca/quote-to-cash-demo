@@ -6,7 +6,7 @@
 
 The page shows a quote from Northwind Labs to Harbor Analytics GmbH, with two line items, calculated totals, and a discount approval status. The Download button saves the quote PDF. It does not sign in to a CRM.
 
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
+Open the live page at https://app.noca.ai/s/hi4lsM0.
 
 ## Flow
 
@@ -18,9 +18,9 @@ flowchart LR
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and publish the page.
-3. Change the discount approval status and download the quote PDF.
+1. Open the live demo: https://app.noca.ai/s/hi4lsM0
+2. Change the discount approval status and download the quote PDF.
+3. To rebuild it, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=quote-to-cash-demo).
 
 ## The exact prompt
@@ -31,13 +31,13 @@ Create a public page for a fictional quote. Prefill seller Northwind Labs and cu
 
 ## How it works
 
-The prompt asks for the page and the fictional records. Noca builds the page. This repository stores the prompt and the product links. It does not call an outside API. When you publish the view URL, that link becomes the live demo.
+The prompt asks for the page and the fictional records. Noca builds the page. This repository stores the prompt and the product links. It does not call an outside API. The published view link above is the live demo.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+Open the live page linked in this repo. It shows the fictional quote and does not connect to a live CRM.
 
 ### Does this demo connect to a live CRM?
 
