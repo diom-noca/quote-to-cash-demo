@@ -1,5 +1,5 @@
 repo: quote-to-cash-demo
-title: Build a fictional quote with discount approval
+title: Quote-to-cash: approve a discount and download the quote
 github: https://github.com/diom-noca/quote-to-cash-demo
 pages: https://diom-noca.github.io/quote-to-cash-demo/
 one_liner: A prompt builds a public quote for Harbor Analytics GmbH, with a discount approval status and a PDF download. It does not connect to a CRM.

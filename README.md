@@ -1,4 +1,4 @@
-# Build a fictional quote with discount approval
+# Quote-to-cash: approve a discount and download the quote
 
 [Quote-to-cash automation](https://noca.ai/solutions/quote-to-cash/) is the Noca solution this demo belongs to. This repository holds a short prompt for a public page with fictional data. It does not connect to a live system.
 
